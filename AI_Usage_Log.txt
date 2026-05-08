@@ -1,0 +1,32 @@
+In accordance with the assignment guidelines, AI tools such as ChatGPT and Gemini were used only as limited support tools during development.
+
+AI assistance was used for:
+
+Understanding high-level concepts such as:
+NP-hardness
+Graph coloring
+DSATUR heuristics
+Simulated annealing
+Approximation terminology
+Clarifying Java syntax and small implementation details such as:
+JSON-style formatting
+Java collection usage
+Boilerplate class structure
+Benchmark plotting using matplotlib
+Minor help with report formatting and mathematical notation.
+
+AI assistance was NOT used for:
+
+designing the final scheduling algorithm
+creating the conflict-resolution logic
+implementing simulated annealing behavior
+developing the penalty function
+writing the optimization strategy
+debugging benchmark failures
+constructing the final reduction proof
+writing the design journal reflections
+analyzing experimental results
+
+All core algorithmic decisions, implementation logic, debugging, testing, and benchmark interpretation were completed independently.
+
+AI served only as a supplementary reference tool and not as a replacement for problem-solving or implementation work.
